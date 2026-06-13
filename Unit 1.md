@@ -78,7 +78,7 @@
     
 - **Mutex Unblock**: 1200 vs 1300 cycles (slight edge)
 
-![[Pasted image 20260613133614.png]]
+![[./Pasted image 20260613133614.png]]
 
 **Key Takeaways:**
 
