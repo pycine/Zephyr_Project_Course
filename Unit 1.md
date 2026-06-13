@@ -59,7 +59,7 @@
 | Debug and analysis | Vendor-specific or DIY | Built-in: `ram_report`, `menuconfig` ... |
 
 ### Runtime Comparison 
-![[Pasted image 20260613133252.png]]
+![Zephyr vs FreeRTOS Mutex and Message Queue Performance](./imgs/Pasted%20image%2020260613133252.png)
 
 **Zephyr (red)** is faster at:
 
@@ -78,7 +78,7 @@
     
 - **Mutex Unblock**: 1200 vs 1300 cycles (slight edge)
 
-![[./Pasted image 20260613133614.png]]
+![Runtime Comparison Benchmark](./imgs/Pasted%20image%2020260613133614.png)
 
 **Key Takeaways:**
 
@@ -113,7 +113,7 @@
 
 ## zephyr architecture
 
- ![[Pasted image 20260613134551.png]]
+![Zephyr Architecture Overview](./imgs/Pasted%20image%2020260613134551.png)
 
 
 ## Environment Setup (Ubuntu)
